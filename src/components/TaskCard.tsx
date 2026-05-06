@@ -3,7 +3,6 @@
 import { deleteTask, updateTaskStatus } from '@/app/actions';
 import { type Task, type Status } from '@/lib/data';
 import { EditTaskDialog } from './EditTaskDialog';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 const PRIORITY_LABEL: Record<Task['priority'], string> = {
